@@ -1,0 +1,517 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Haven & Co. Realty | Immersive Home Tours</title>
+  <meta name="description" content="Haven & Co. Realty helps buyers, sellers, investors and businesses make smarter real estate moves." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Cpath d=%27M16 3 3 13v16h9v-9h8v9h9V13z%27 fill=%27%23c8693a%27/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/journey.css" />
+  <script>document.documentElement.classList.add('js');
+    /* failsafe: never leave the preloader up if a script fails */
+    setTimeout(function(){var d=document.documentElement;d.classList.remove('is-loading');d.classList.add('is-ready');},9000);</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+  <div class="preloader" aria-hidden="true">
+    <div class="pl-inner"><svg viewBox="0 0 32 32" width="40" height="40"><path d="M16 3 3 13v16h9v-9h8v9h9V13z" fill="currentColor"/></svg><p class="pl-name">Haven<em>&amp;Co.</em></p><p class="pl-count"><span>0</span>%</p><i class="pl-bar"><i></i></i></div>
+  </div>
+  <div class="cursor" aria-hidden="true"><i class="cursor-dot"></i><i class="cursor-ring"><span></span></i></div>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="logo" aria-label="Haven & Co. Realty home">
+        <svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><path d="M16 3 3 13v16h9v-9h8v9h9V13z" fill="currentColor"/></svg>
+        <span>Haven<em>&amp;Co.</em></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main">
+        <ul>
+          <li class="has-mega">
+            <button class="nav-link" aria-expanded="false" aria-controls="mega-solutions">Solutions <i class="chev"></i></button>
+            <div class="mega" id="mega-solutions">
+              <div class="mega-grid">
+                <a href="#solutions" data-tab="buyers"><strong>Buy a home</strong><span>Search, tour and win the offer.</span></a>
+                <a href="#solutions" data-tab="sellers"><strong>Sell your home</strong><span>Pricing, staging and marketing.</span></a>
+                <a href="#solutions" data-tab="investors"><strong>Invest</strong><span>Rental and multi-family deals.</span></a>
+                <a href="#solutions" data-tab="commercial"><strong>Commercial</strong><span>Office, retail and industrial space.</span></a>
+              </div>
+              <a class="mega-feature" href="#calculator">
+                <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=600&q=70" alt="" loading="lazy" />
+                <span>What can you afford? <b>Try the calculator →</b></span>
+              </a>
+            </div>
+          </li>
+          <li><a class="nav-link" href="#journey">The Tour</a></li>
+          <li><a class="nav-link" href="#listings">Listings</a></li>
+          <li><a class="nav-link" href="#neighborhoods">Neighborhoods</a></li>
+          <li><a class="nav-link" href="#insights">Insights</a></li>
+          <li><a class="nav-link" href="#process">How it works</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+15555550123" class="phone">(555) 555-0123</a>
+        <a href="#contact" class="btn btn-accent btn-sm">Book a consultation</a>
+        <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <a href="#journey">The Tour</a>
+      <a href="#solutions">Solutions</a>
+      <a href="#listings">Listings</a>
+      <a href="#neighborhoods">Neighborhoods</a>
+      <a href="#calculator">Mortgage calculator</a>
+      <a href="#insights">Insights</a>
+      <a href="#contact" class="btn btn-accent">Book a consultation</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ================= IMMERSIVE JOURNEY =================
+         A pinned, scroll-driven "camera" that flies through the residence.
+         Each .shot is one frame of the story; js/journey.js animates them.
+         Images in assets/img were generated with Higgsfield. -->
+    <section class="journey" id="journey" aria-label="Virtual tour of the Olive Hill Residence">
+      <div class="stage">
+        <div class="cam">
+          <div class="shot s0" data-origin="50% 44%">
+            <img src="assets/img/aerial.jpg" alt="Aerial view of a modern white and oak villa with a long infinity pool at golden hour" fetchpriority="high" />
+          </div>
+          <div class="shot s1">
+            <img src="assets/img/living.jpg" alt="Double-height living room opening onto the pool and hills" />
+            <button class="hotspot" style="left:66%;top:20%" data-tip="Hand-blown glass chandelier, 4 m drop"><span class="sr-only">Chandelier</span></button>
+            <button class="hotspot" style="left:86%;top:60%" data-tip="Travertine wood-burning fireplace"><span class="sr-only">Fireplace</span></button>
+            <button class="hotspot" style="left:20%;top:52%" data-tip="12 m pocket glass wall slides fully away"><span class="sr-only">Glass wall</span></button>
+          </div>
+          <div class="shot s2">
+            <img src="assets/img/kitchen.jpg" alt="Kitchen with a long travertine island and oak cabinetry" />
+            <button class="hotspot" style="left:52%;top:58%" data-tip="5.2 m honed travertine island"><span class="sr-only">Island</span></button>
+            <button class="hotspot" style="left:52%;top:16%" data-tip="Brushed-brass pendant lights"><span class="sr-only">Pendants</span></button>
+            <button class="hotspot" style="left:24%;top:42%" data-tip="Opens onto the olive grove"><span class="sr-only">Garden</span></button>
+          </div>
+          <div class="shot s3">
+            <img src="assets/img/suite.jpg" alt="Primary bedroom suite facing a glass wall and the hills at sunrise" />
+            <button class="hotspot" style="left:47%;top:38%" data-tip="East-facing: sunrise over the hills"><span class="sr-only">View</span></button>
+          </div>
+          <div class="shot s4">
+            <img src="assets/img/spa.jpg" alt="Spa bathroom with a carved stone bathtub beside a tall window" />
+            <button class="hotspot" style="left:54%;top:76%" data-tip="Single-block carved stone tub"><span class="sr-only">Bathtub</span></button>
+          </div>
+          <div class="shot s5">
+            <img src="assets/img/evening.jpg" alt="The villa glowing at blue hour, reflected in the infinity pool" />
+          </div>
+        </div>
+
+        <div class="fx fx-shade" aria-hidden="true"></div>
+        <div class="fx fx-leak" aria-hidden="true"></div>
+        <div class="fx fx-flash" aria-hidden="true"></div>
+        <canvas class="fx motes" aria-hidden="true"></canvas>
+        <div class="fx fx-grain" aria-hidden="true"></div>
+
+        <div class="caps">
+          <div class="cap c0">
+            <p class="eyebrow light">Exclusive listing · The Olive Hill Residence</p>
+            <h1 class="cap-title"><span>A home you can</span> <span>feel before</span> <span>you visit.</span></h1>
+            <p class="cap-sub">Scroll to take the tour.</p>
+          </div>
+          <div class="cap c1"><span class="cap-num">01 / Living</span><h2>Step inside.</h2><p>A double-height living room. The 12-metre glass wall slides away, so the pool and the hills become part of the room.</p></div>
+          <div class="cap c2"><span class="cap-num">02 / Kitchen</span><h2>Gather.</h2><p>Travertine, oak and brass. Morning light falls across the olive grove.</p></div>
+          <div class="cap c3"><span class="cap-num">03 / Primary suite</span><h2>Rest.</h2><p>East-facing, so you wake up to the sun over the hills.</p></div>
+          <div class="cap c4"><span class="cap-num">04 / Spa bath</span><h2>Unwind.</h2><p>A carved-stone tub, limestone walls and a window full of lavender.</p></div>
+          <div class="cap c5">
+            <p class="eyebrow light">5 bed · 6 bath · 6,100 sq ft · $3,100,000</p>
+            <h2>Find the home that feels like this.</h2>
+            <form class="search-card" id="hero-search" role="search">
+              <div class="search-tabs" role="tablist" aria-label="Search type">
+                <button type="button" role="tab" aria-selected="true" class="active" data-mode="buy">Buy</button>
+                <button type="button" role="tab" aria-selected="false" data-mode="rent">Rent</button>
+                <button type="button" role="tab" aria-selected="false" data-mode="sell">Sell</button>
+              </div>
+              <div class="search-fields">
+                <label class="field">
+                  <span>Location</span>
+                  <input type="text" name="location" placeholder="City, neighborhood or ZIP" autocomplete="off" />
+                </label>
+                <label class="field">
+                  <span>Property type</span>
+                  <select name="type">
+                    <option>Any type</option><option>House</option><option>Condo</option><option>Townhome</option><option>Multi-family</option><option>Commercial</option>
+                  </select>
+                </label>
+                <label class="field">
+                  <span>Max price</span>
+                  <select name="price">
+                    <option>No max</option><option>$500k</option><option>$750k</option><option>$1M</option><option>$2M+</option>
+                  </select>
+                </label>
+                <button class="btn btn-accent search-btn" type="submit">
+                  <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M10 2a8 8 0 1 0 4.9 14.3l5.4 5.4 1.4-1.4-5.4-5.4A8 8 0 0 0 10 2zm0 2a6 6 0 1 1 0 12 6 6 0 0 1 0-12z" fill="currentColor"/></svg>
+                  <span>Search</span>
+                </button>
+              </div>
+            </form>
+            <a href="#contact" class="btn btn-ghost">Book a private tour of this home →</a>
+          </div>
+        </div>
+
+        <nav class="rail" aria-label="Tour chapters">
+          <button data-ch="0"><i></i><span>Arrive</span></button>
+          <button data-ch="1"><i></i><span>Living</span></button>
+          <button data-ch="2"><i></i><span>Kitchen</span></button>
+          <button data-ch="3"><i></i><span>Suite</span></button>
+          <button data-ch="4"><i></i><span>Spa</span></button>
+          <button data-ch="5"><i></i><span>Evening</span></button>
+        </nav>
+
+        <div class="hud" aria-hidden="true">
+          <span class="hud-room">Olive Hill · Arrival</span>
+          <span class="hud-scroll"><b class="hud-count">01</b> / 06<i class="hud-bar"><i></i></i></span>
+        </div>
+
+        <a href="#solutions" class="skip-tour">Skip tour ↓</a>
+        <div class="scroll-cue" aria-hidden="true"><span></span></div>
+      </div>
+    </section>
+
+    <!-- ================= MARQUEE ================= -->
+    <div class="marquee" aria-label="Areas we serve">
+      <div class="marquee-track">
+        <span>Downtown</span><span>Oak Hills</span><span>Lakeshore</span><span>Midtown</span><span>Riverside</span><span>Cedar Park</span><span>Old Town</span><span>Harbor District</span>
+        <span aria-hidden="true">Downtown</span><span aria-hidden="true">Oak Hills</span><span aria-hidden="true">Lakeshore</span><span aria-hidden="true">Midtown</span><span aria-hidden="true">Riverside</span><span aria-hidden="true">Cedar Park</span><span aria-hidden="true">Old Town</span><span aria-hidden="true">Harbor District</span>
+      </div>
+    </div>
+
+    <!-- ================= SOLUTIONS TABS ================= -->
+    <section class="section solutions" id="solutions">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Who we help</p>
+          <h2>One team for every kind of move.</h2>
+        </div>
+
+        <div class="tabs reveal" role="tablist" aria-label="Solutions">
+          <button role="tab" id="tab-buyers" aria-controls="panel-buyers" aria-selected="true" class="active">Buyers</button>
+          <button role="tab" id="tab-sellers" aria-controls="panel-sellers" aria-selected="false" tabindex="-1">Sellers</button>
+          <button role="tab" id="tab-investors" aria-controls="panel-investors" aria-selected="false" tabindex="-1">Investors</button>
+          <button role="tab" id="tab-commercial" aria-controls="panel-commercial" aria-selected="false" tabindex="-1">Commercial</button>
+          <span class="tab-indicator" aria-hidden="true"></span>
+        </div>
+
+        <div class="tab-panels">
+          <article class="tab-panel active" role="tabpanel" id="panel-buyers" aria-labelledby="tab-buyers">
+            <div class="panel-media"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=70" alt="Bright modern home exterior" loading="lazy" /></div>
+            <div class="panel-copy">
+              <h3>Find the place that fits your life.</h3>
+              <p>We match you with homes before they hit the big portals, walk you through every tour, and negotiate like it's our own money.</p>
+              <ul class="checks">
+                <li>Off-market and coming-soon alerts</li>
+                <li>Neighborhood, school and commute reports</li>
+                <li>Offer strategy backed by real comps</li>
+              </ul>
+              <a href="#contact" class="btn btn-dark">Start my home search</a>
+            </div>
+          </article>
+
+          <article class="tab-panel" role="tabpanel" id="panel-sellers" aria-labelledby="tab-sellers" hidden>
+            <div class="panel-media"><img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1200&q=70" alt="Agent handing house keys to a client" loading="lazy" /></div>
+            <div class="panel-copy">
+              <h3>Sell for more, with less stress.</h3>
+              <p>Data-driven pricing, professional staging and photography, and a marketing plan built to create competition for your home.</p>
+              <ul class="checks">
+                <li>Free home valuation in 24 hours</li>
+                <li>Pro photos, video and 3D tours</li>
+                <li>Weekly reports on showings and feedback</li>
+              </ul>
+              <a href="#contact" class="btn btn-dark">Get my home's value</a>
+            </div>
+          </article>
+
+          <article class="tab-panel" role="tabpanel" id="panel-investors" aria-labelledby="tab-investors" hidden>
+            <div class="panel-media"><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=70" alt="City apartment towers" loading="lazy" /></div>
+            <div class="panel-copy">
+              <h3>Build a portfolio that pays.</h3>
+              <p>From your first rental to 50-unit buildings, we underwrite deals with you and connect you to lenders, contractors and property managers.</p>
+              <ul class="checks">
+                <li>Cash-flow and cap-rate analysis on every deal</li>
+                <li>1031 exchange coordination</li>
+                <li>Trusted property management partners</li>
+              </ul>
+              <a href="#contact" class="btn btn-dark">Talk to an investment advisor</a>
+            </div>
+          </article>
+
+          <article class="tab-panel" role="tabpanel" id="panel-commercial" aria-labelledby="tab-commercial" hidden>
+            <div class="panel-media"><img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=70" alt="Modern open-plan office" loading="lazy" /></div>
+            <div class="panel-copy">
+              <h3>Space that works as hard as you do.</h3>
+              <p>Office, retail, and industrial leasing and sales. We represent tenants and owners with clear terms and no surprises.</p>
+              <ul class="checks">
+                <li>Tenant and landlord representation</li>
+                <li>Site selection and lease negotiation</li>
+                <li>Build-out and relocation planning</li>
+              </ul>
+              <a href="#contact" class="btn btn-dark">Find commercial space</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= STATS ================= -->
+    <section class="stats" aria-label="Our results">
+      <div class="container stats-grid">
+        <div class="stat reveal"><b><span class="count" data-to="1.2" data-decimals="1" data-prefix="$">0</span>B</b><span>in homes sold</span></div>
+        <div class="stat reveal"><b><span class="count" data-to="2400">0</span>+</b><span>families moved</span></div>
+        <div class="stat reveal"><b><span class="count" data-to="101">0</span>%</b><span>average sale-to-list price</span></div>
+        <div class="stat reveal"><b><span class="count" data-to="14">0</span></b><span>average days on market</span></div>
+      </div>
+    </section>
+
+    <!-- ================= LISTINGS (horizontal scroll) ================= -->
+    <section class="listings" id="listings">
+      <div class="listings-pin">
+        <div class="container listings-head">
+          <div>
+            <p class="eyebrow">Featured listings</p>
+            <h2>Homes worth a closer look.</h2>
+          </div>
+          <div class="chips" role="group" aria-label="Filter listings">
+            <button class="chip active" data-filter="all">All</button>
+            <button class="chip" data-filter="sale">For sale</button>
+            <button class="chip" data-filter="new">New</button>
+            <button class="chip" data-filter="luxury">Luxury</button>
+          </div>
+        </div>
+        <div class="listings-viewport">
+          <div class="listings-track" id="listings-track"><!-- rendered by js/listings.js --></div>
+        </div>
+        <p class="container drag-hint"><em class="hint-text">Swipe to see more</em> <span>→</span></p>
+      </div>
+    </section>
+
+    <!-- ================= PROCESS ================= -->
+    <section class="section process" id="process">
+      <div class="container process-grid">
+        <div class="process-intro">
+          <p class="eyebrow">How it works</p>
+          <h2>Four steps from hello to keys in hand.</h2>
+          <p class="muted">No jargon, no pressure. You'll always know what's next and who to call.</p>
+          <a href="#contact" class="btn btn-dark">Get started</a>
+        </div>
+        <ol class="steps">
+          <span class="steps-line" aria-hidden="true"><span></span></span>
+          <li class="step"><span class="step-num">01</span><h3>Discovery call</h3><p>A 20-minute conversation about your goals, timeline and budget. We'll tell you honestly what's realistic.</p></li>
+          <li class="step"><span class="step-num">02</span><h3>Strategy &amp; plan</h3><p>A custom plan with pricing data, target neighborhoods or a marketing timeline, plus the lender and inspector introductions you need.</p></li>
+          <li class="step"><span class="step-num">03</span><h3>Search or list</h3><p>We tour homes with you or launch your listing. Expect weekly updates and same-day answers.</p></li>
+          <li class="step"><span class="step-num">04</span><h3>Negotiate &amp; close</h3><p>We handle offers, inspections, appraisal and paperwork through closing day, and we stay in touch afterwards.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= CALCULATOR ================= -->
+    <section class="section calculator" id="calculator">
+      <div class="container calc-grid">
+        <div class="calc-copy reveal">
+          <p class="eyebrow light">Mortgage calculator</p>
+          <h2>See what your monthly payment could be.</h2>
+          <p>Move the sliders to estimate principal, interest, taxes and insurance. For a real pre-approval, we'll connect you with a trusted local lender.</p>
+        </div>
+
+        <form class="calc-card reveal" id="calc" onsubmit="return false">
+          <div class="calc-row">
+            <label for="c-price">Home price <output id="o-price"></output></label>
+            <input type="range" id="c-price" min="100000" max="3000000" step="5000" value="650000" />
+          </div>
+          <div class="calc-row">
+            <label for="c-down">Down payment <output id="o-down"></output></label>
+            <input type="range" id="c-down" min="0" max="50" step="1" value="20" />
+          </div>
+          <div class="calc-row">
+            <label for="c-rate">Interest rate <output id="o-rate"></output></label>
+            <input type="range" id="c-rate" min="2" max="10" step="0.05" value="6.25" />
+          </div>
+          <div class="calc-row">
+            <span class="label">Loan term</span>
+            <div class="seg" role="radiogroup" aria-label="Loan term">
+              <label><input type="radio" name="term" value="15" /> <span>15 yr</span></label>
+              <label><input type="radio" name="term" value="30" checked /> <span>30 yr</span></label>
+            </div>
+          </div>
+
+          <div class="calc-result" aria-live="polite">
+            <span>Estimated monthly payment</span>
+            <b id="o-total">$0</b>
+            <div class="calc-bar" aria-hidden="true"><i class="b-pi"></i><i class="b-tax"></i><i class="b-ins"></i></div>
+            <ul class="calc-legend">
+              <li><i class="b-pi"></i>Principal &amp; interest <b id="o-pi"></b></li>
+              <li><i class="b-tax"></i>Property tax <b id="o-tax"></b></li>
+              <li><i class="b-ins"></i>Insurance <b id="o-ins"></b></li>
+            </ul>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ================= NEIGHBORHOODS ================= -->
+    <section class="section neighborhoods" id="neighborhoods">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Neighborhood guides</p>
+          <h2>Know the street before you knock.</h2>
+        </div>
+        <div class="hood-grid">
+          <a href="#contact" class="hood hood-lg reveal">
+            <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1400&q=70" alt="Downtown skyline" loading="lazy" />
+            <div class="hood-info"><h3>Downtown</h3><p>Lofts, high-rises, walk to everything.</p><span>Median $640k · 212 homes</span></div>
+          </a>
+          <a href="#contact" class="hood reveal">
+            <img src="https://images.unsplash.com/photo-1449844908441-8829872d2607?auto=format&fit=crop&w=900&q=70" alt="Tree-lined suburban house" loading="lazy" />
+            <div class="hood-info"><h3>Oak Hills</h3><p>Quiet streets, top-rated schools.</p><span>Median $780k · 96 homes</span></div>
+          </a>
+          <a href="#contact" class="hood reveal">
+            <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=70" alt="Light-filled living room" loading="lazy" />
+            <div class="hood-info"><h3>Lakeshore</h3><p>Water views and weekend energy.</p><span>Median $1.1M · 54 homes</span></div>
+          </a>
+          <a href="#contact" class="hood hood-wide reveal">
+            <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=1400&q=70" alt="City at night" loading="lazy" />
+            <div class="hood-info"><h3>Midtown</h3><p>Restaurants, nightlife and new condos.</p><span>Median $520k · 167 homes</span></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TESTIMONIALS ================= -->
+    <section class="section testimonials" aria-label="Client stories">
+      <div class="container">
+        <div class="section-head center reveal">
+          <p class="eyebrow">Client stories</p>
+          <h2>Don't take our word for it.</h2>
+        </div>
+        <div class="carousel reveal" id="carousel">
+          <div class="carousel-track">
+            <figure class="quote">
+              <blockquote>"We were outbid four times before Haven. They found us an off-market home in two weeks and got it under asking."</blockquote>
+              <figcaption><img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=160&h=160&q=70" alt="" loading="lazy" /><span><b>Priya S.</b> First-time buyer, Oak Hills</span></figcaption>
+            </figure>
+            <figure class="quote">
+              <blockquote>"Our condo sold in six days for 7% over list. The staging and photos made all the difference."</blockquote>
+              <figcaption><img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=160&h=160&q=70" alt="" loading="lazy" /><span><b>Daniel R.</b> Seller, Midtown</span></figcaption>
+            </figure>
+            <figure class="quote">
+              <blockquote>"They ran the numbers on every duplex with me. I'm now at five doors and every one cash-flows."</blockquote>
+              <figcaption><img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=160&h=160&q=70" alt="" loading="lazy" /><span><b>Maria L.</b> Investor, Riverside</span></figcaption>
+            </figure>
+          </div>
+          <div class="carousel-controls">
+            <button class="c-prev" aria-label="Previous story">←</button>
+            <div class="c-dots" role="tablist" aria-label="Choose story"></div>
+            <button class="c-next" aria-label="Next story">→</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= INSIGHTS ================= -->
+    <section class="section insights" id="insights">
+      <div class="container">
+        <div class="section-head split-head reveal">
+          <div>
+            <p class="eyebrow">Insights</p>
+            <h2>Market intel, in plain English.</h2>
+          </div>
+          <a href="#contact" class="link-arrow">Get the monthly report →</a>
+        </div>
+        <div class="card-grid">
+          <a class="post reveal" href="#contact">
+            <div class="post-media"><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy" /></div>
+            <span class="tag">Market report</span>
+            <h3>Q4 market update: where prices are heading next</h3>
+            <p>Inventory, rates and what it means for buyers and sellers this winter.</p>
+          </a>
+          <a class="post reveal" href="#contact">
+            <div class="post-media"><img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy" /></div>
+            <span class="tag">Selling</span>
+            <h3>7 low-cost staging moves that sell homes faster</h3>
+            <p>Small changes our clients make before photos that buyers notice.</p>
+          </a>
+          <a class="post reveal" href="#contact">
+            <div class="post-media"><img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy" /></div>
+            <span class="tag">Buying</span>
+            <h3>First-time buyer checklist: from pre-approval to closing</h3>
+            <p>Every step, document and cost, explained in order.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section contact" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy reveal">
+          <p class="eyebrow light">Let's talk</p>
+          <h2>Tell us about your move.</h2>
+          <p>A local advisor will reach out within one business day. No obligation, no spam.</p>
+          <ul class="contact-list">
+            <li><b>Call</b><a href="tel:+15555550123">(555) 555-0123</a></li>
+            <li><b>Email</b><a href="mailto:hello@example.com">hello@example.com</a></li>
+            <li><b>Visit</b><span>123 Main Street, Suite 200, Your City</span></li>
+          </ul>
+        </div>
+
+        <!-- To receive submissions: see README.md → "Make the contact form work" -->
+        <form class="contact-form reveal" id="contact-form" action="#" method="POST" novalidate>
+          <fieldset class="interest">
+            <legend>I'm interested in</legend>
+            <label><input type="radio" name="interest" value="Buying" checked /><span>Buying</span></label>
+            <label><input type="radio" name="interest" value="Selling" /><span>Selling</span></label>
+            <label><input type="radio" name="interest" value="Investing" /><span>Investing</span></label>
+            <label><input type="radio" name="interest" value="Commercial" /><span>Commercial</span></label>
+          </fieldset>
+          <div class="form-row">
+            <label class="field"><span>Full name</span><input name="name" required autocomplete="name" /><small class="err">Please enter your name.</small></label>
+            <label class="field"><span>Phone</span><input name="phone" type="tel" autocomplete="tel" /></label>
+          </div>
+          <label class="field"><span>Email</span><input name="email" type="email" required autocomplete="email" /><small class="err">Please enter a valid email.</small></label>
+          <label class="field"><span>Anything else?</span><textarea name="message" rows="3" placeholder="Timeline, budget, neighborhoods…"></textarea></label>
+          <button class="btn btn-accent btn-block" type="submit">Send message</button>
+          <p class="form-success" role="status" hidden>Thanks! We'll be in touch within one business day.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#top" class="logo light"><svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path d="M16 3 3 13v16h9v-9h8v9h9V13z" fill="currentColor"/></svg><span>Haven<em>&amp;Co.</em></span></a>
+        <p class="muted-light">Helping people move forward, one home at a time.</p>
+      </div>
+      <div><h4>Explore</h4><a href="#listings">Listings</a><a href="#neighborhoods">Neighborhoods</a><a href="#calculator">Calculator</a><a href="#insights">Insights</a></div>
+      <div><h4>Services</h4><a href="#solutions">Buying</a><a href="#solutions">Selling</a><a href="#solutions">Investing</a><a href="#solutions">Commercial</a></div>
+      <div><h4>Contact</h4><a href="tel:+15555550123">(555) 555-0123</a><a href="mailto:hello@example.com">hello@example.com</a><span class="muted-light">123 Main Street, Your City</span></div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> Haven &amp; Co. Realty. All rights reserved. License #00000000</span>
+      <span class="eho">Equal Housing Opportunity</span>
+    </div>
+  </footer>
+
+  <a href="#top" class="to-top" aria-label="Back to top">↑</a>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="js/listings.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/journey.js" defer></script>
+</body>
+</html>
