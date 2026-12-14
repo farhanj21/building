@@ -54,6 +54,7 @@ building/
 5. **Listings**: edit `js/listings.js`. The `sale`, `new` and `luxury` tags drive the filter buttons.
 6. **Numbers and reviews**: the stats ($1.2B, 2,400+ …) and the testimonials are **placeholders**. Replace them with real figures and real client quotes (with permission) before launch. Advertising made-up results or reviews can break real-estate advertising and consumer-protection rules.
 7. **Mortgage assumptions**: set `TAX_RATE` and `INS_RATE` in `js/main.js` for your area.
+8. **Social sharing**: in the `<head>` of `index.html`, replace `https://www.example.com/` with your live domain. Link previews need full URLs, so they won't show an image until you do. The preview image is `assets/img/og-image.jpg` (1200×630). It has the brand name drawn into it, so remake it if you rename the site.
 
 ### The tour
 
