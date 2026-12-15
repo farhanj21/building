@@ -1,6 +1,6 @@
 # building
 
-**Haven & Co. Realty**: a scroll-driven real estate website with an immersive virtual home tour. Plain HTML, CSS and JavaScript, with no build step.
+**Builders & Co.**: a scroll-driven real estate website with an immersive virtual home tour. Plain HTML, CSS and JavaScript, with no build step.
 
 ## Features
 
