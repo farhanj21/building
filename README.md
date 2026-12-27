@@ -1,7 +1,6 @@
 # building
 
-**Builders & Co.**: a scroll-driven real estate website with an immersive virtual home tour. Plain HTML, CSS and JavaScript, with no build step.
-
+**Builders & Co**: a scroll-driven real estate website with an immersive virtual home tour. Plain HTML, CSS and JavaScript
 ## Features
 
 - **Immersive tour**: as you scroll, a virtual camera starts with a drone push-in, flies through the glass doors, moves through the living room, kitchen, suite and spa, and ends outside at blue hour with a search box.
